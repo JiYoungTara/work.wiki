@@ -55,6 +55,6 @@
     at [languages:1002] Open(a2xx/text/a2xx_languages.cc:235)
     at Open(apc_ts_service.cc:358)
 06/10/2020:19:22:04 [fatal:1002] 시스템 초기화에 실패했습니다.(AimToG에 문의하세요.)
-
+==>> conf/netfunnel.ts.properties.this에 가서 language 부분의 경로를 맞춰줬는데도 해결이 안됨....;;;; 
 
 
