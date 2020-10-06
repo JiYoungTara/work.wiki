@@ -39,7 +39,22 @@
 - make
 
 
+## netfunnel3 > server >> conf >> vi netfunnel.ts.properties 로 들어가서 ip 부분을 변경해줘야함.
+현재 나의 vmware 주소는 192.168.112.128 이므로 이 주소로 변경
 
- 
+## netfunnel3 > server 안에 appinsightor_htdocs 가 있어야함. 
+- server 안에 git clone git@github.com:AimToG/appinsightor-htdocs.git 해줌. 
+
+## 그리고 나서 bin 안에 ./netfunnel_ts --start 를 시켜줌
+
+### 오류가 난다면 
+- server >> logs 를 vi netfunnel.ts.log 를 확인해보면 알 수 있음
+
+### 아래와 같은 오류 발생. 뭐징;;; 
+06/10/2020:19:22:04 [fatal] Languages 설정된 파일(htdocs/languages/appinsightor.languages)이 올바르지 않습니다.
+    at [languages:1002] Open(a2xx/text/a2xx_languages.cc:235)
+    at Open(apc_ts_service.cc:358)
+06/10/2020:19:22:04 [fatal:1002] 시스템 초기화에 실패했습니다.(AimToG에 문의하세요.)
+
 
 
